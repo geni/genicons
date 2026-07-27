@@ -140,6 +140,7 @@
 [data-genicon="documents"]:before              { content: "\e102" }
 [data-genicon="gift"]:before                   { content: "\e103" }
 [data-genicon="tree-match"]:before             { content: "\e309" }
+/* original smart-match icon: [data-genicon="smart-match"]:before { content: "\e306" } */
 [data-genicon="smart-match"]:before            { content: "\e306" }
 [data-genicon="record-match"]:before           { content: "\e104" }
 [data-genicon="facebook"]:before               { content: "\e200" }

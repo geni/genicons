@@ -3,13 +3,16 @@
 *     @font-face logic
 */
 
+/* These urls are literal rather than asset-url, so Sprockets passes them straight through and they
+ * never get a digest.  Bump ?v= whenever files/ changes or browsers keep serving their cached copy
+ * of the previous font forever. */
 @font-face {
   font-family: 'genicons';
-  src: url('/fonts/genicons/files/genicons.eot'); /* IE9 Compat Modes */
-  src: url('/fonts/genicons/files/genicons.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
-       url('/fonts/genicons/files/genicons.woff') format('woff'), /* Modern Browsers */
-       url('/fonts/genicons/files/genicons.ttf')  format('truetype'), /* Safari, Android, iOS */
-       url('/fonts/genicons/files/genicons.svg#7fdbe7cb2c75998f22e595bc0a1d3c52') format('svg'); /* Legacy iOS */
+  src: url('/fonts/genicons/files/genicons.eot?v=2'); /* IE9 Compat Modes */
+  src: url('/fonts/genicons/files/genicons.eot?v=2#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('/fonts/genicons/files/genicons.woff?v=2') format('woff'), /* Modern Browsers */
+       url('/fonts/genicons/files/genicons.ttf?v=2')  format('truetype'), /* Safari, Android, iOS */
+       url('/fonts/genicons/files/genicons.svg?v=2#7fdbe7cb2c75998f22e595bc0a1d3c52') format('svg'); /* Legacy iOS */
        
   font-style:   normal;
   font-weight:  400;
@@ -140,7 +143,6 @@
 [data-genicon="documents"]:before              { content: "\e102" }
 [data-genicon="gift"]:before                   { content: "\e103" }
 [data-genicon="tree-match"]:before             { content: "\e309" }
-/* original smart-match icon: [data-genicon="smart-match"]:before { content: "\e306" } */
 [data-genicon="smart-match"]:before            { content: "\e306" }
 [data-genicon="record-match"]:before           { content: "\e104" }
 [data-genicon="facebook"]:before               { content: "\e200" }
